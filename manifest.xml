@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <PoBVersion>
-	<Version number="2.69.0-atlas.7ecb89d2" />
+	<Version number="2.69.0-atlas.1a50cfb6" />
 	<Source part="default" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/" />
 	<Source part="runtime" platform="win32" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/runtime/" />
 	<Source part="program" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/src/" />
@@ -263,7 +263,7 @@
 	<File name="Data/IncursionDropOnly.lua" part="program" sha1="1fa5c24b1bf897e781c54b3ce7a7fcd7d23fd645" />
 	<File name="Data/Minions.lua" part="program" sha1="ee611478dcbfdfeaeb70363b81bd26de5f76d59f" />
 	<File name="Data/Misc.lua" part="program" sha1="ebc374ff410463a88fbd8ac1676f1bfcaeede7d0" />
-	<File name="Data/ModCache.lua" part="program" sha1="fada721ed10c2e8d432ca05287b5cde77f50b6cb" />
+	<File name="Data/ModCache.lua" part="program" sha1="21aafdc73b1bacd65f239a9c3c1ece70a0a726ce" />
 	<File name="Data/ModCorrupted.lua" part="program" sha1="0087ccefabfcd69970ed590553682ec298ead18a" />
 	<File name="Data/ModDelve.lua" part="program" sha1="75004eb226f0022fae16799028574ade53ece99b" />
 	<File name="Data/ModEldritch.lua" part="program" sha1="9e20d0e4446a9bd5b21c712c32d36155194738f8" />
@@ -435,7 +435,7 @@
 	<File name="Modules/ItemSlotHelper.lua" part="program" sha1="4b7d441f9ade5d57c413aa1f8f8067b654cfb927" />
 	<File name="Modules/ItemTools.lua" part="program" sha1="754bbbed69c10706aa403446433c3741e21c4556" />
 	<File name="Modules/Main.lua" part="program" sha1="ea1348ea407a630766b029550fdd5b38064b98f6" />
-	<File name="Modules/ModParser.lua" part="program" sha1="11f40171aa26c1e7ff5e41ce5c807bab02de0901" />
+	<File name="Modules/ModParser.lua" part="program" sha1="1ece26590071553f1b8f0652b2650dfcc853b899" />
 	<File name="Modules/ModTools.lua" part="program" sha1="c987491da4021b5bdc4744b5eec84fb5995284cf" />
 	<File name="Modules/PantheonTools.lua" part="program" sha1="ebe91a7d8f8444a6061acf4758da0e775cc8c314" />
 	<File name="Modules/StatDescriber.lua" part="program" sha1="05f5a888f3d88c63920dde8e46500e102eef7025" />
