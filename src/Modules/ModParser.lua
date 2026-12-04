@@ -80,6 +80,7 @@ local formList = {
 	["^(%d+)%% less"] = "LESS",
 	["^([%+%-][%d%.]+)%%?"] = "BASE",
 	["^([%+%-][%d%.]+)%%? to"] = "BASE",
+	["^have ([%+%-][%d%.]+)%%? to"] = "BASE", -- "Players have +40 to maximum Life ..." (3.30 unique wording)
 	["^([%+%-]?[%d%.]+)%%? of"] = "BASE",
 	["^([%+%-][%d%.]+)%%? base"] = "BASE",
 	["^([%+%-]?[%d%.]+)%%? additional"] = "BASE",
