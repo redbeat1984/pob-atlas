@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <PoBVersion>
-	<Version number="2.69.0-atlas.1a50cfb6" />
+	<Version number="2.69.0-atlas.562652da" />
 	<Source part="default" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/" />
 	<Source part="runtime" platform="win32" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/runtime/" />
 	<Source part="program" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/src/" />
@@ -418,7 +418,7 @@
 	<File name="Modules/CalcFormat.lua" part="program" sha1="eacfddab6dc96067db1822b48d906d20d25708dc" />
 	<File name="Modules/CalcMirages.lua" part="program" sha1="779ea9b6d2905c5a08fb6fc781ce4631e8247a70" />
 	<File name="Modules/CalcOffence.lua" part="program" sha1="76a447db5bea403f313a4e30444658f08028c4fe" />
-	<File name="Modules/CalcPerform.lua" part="program" sha1="94b4ecfb01916a26e24f25cfff4b498b5eadfd72" />
+	<File name="Modules/CalcPerform.lua" part="program" sha1="94d4cb7c7aa3f11df44135bea8fbffa026a48958" />
 	<File name="Modules/Calcs.lua" part="program" sha1="827dcf77d65ce8ce5ecc58d712b9b9824ec9b810" />
 	<File name="Modules/CalcSections.lua" part="program" sha1="a79cf6607d6eec5c7c99259debc6ea258797d12f" />
 	<File name="Modules/CalcSetup.lua" part="program" sha1="21eebf4c412b0707ceaa84de4f28d39ff7086a8b" />
