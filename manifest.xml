@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <PoBVersion>
-	<Version number="2.69.1-atlas.2565c9fd" />
+	<Version number="2.69.1-atlas.6cd5a4ee" />
 	<Source part="default" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/" />
 	<Source part="runtime" platform="win32" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/runtime/" />
 	<Source part="program" url="https://raw.githubusercontent.com/redbeat1984/pob-atlas/{branch}/src/" />
@@ -145,7 +145,7 @@
 	<File name="Classes/ButtonControl.lua" part="program" sha1="dd46384fc87d495e7ef5a11803cfc70360ac8bf1" />
 	<File name="Classes/CalcBreakdownControl.lua" part="program" sha1="d5c4710aa939ed6379666704db09752b36d41651" />
 	<File name="Classes/CalcSectionControl.lua" part="program" sha1="ace88981a36381c6ccecbdb76ee1b9b04d1afeaf" />
-	<File name="Classes/CalcsTab.lua" part="program" sha1="dd132233119d6b102b92b07af1e29c16fa649e8b" />
+	<File name="Classes/CalcsTab.lua" part="program" sha1="9975cb03ea024e15315ec6ce2f2a61edea110ad7" />
 	<File name="Classes/CheckBoxControl.lua" part="program" sha1="801ffca613485c5c8c35d1d88e208d9edcb9aaf0" />
 	<File name="Classes/CompareBuySimilar.lua" part="program" sha1="e2724f8cf1d8a6bcfec34f04aa84afe0ab9625b5" />
 	<File name="Classes/CompareCalcsHelpers.lua" part="program" sha1="61d00298ee05ed78238cf16b575fff0526b2342b" />
